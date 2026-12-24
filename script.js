@@ -124,7 +124,7 @@ async function mudarIdioma(idioma){
 
 }
 
-const idioma = localStorage.getItem("idioma") || "pt";
+const idioma = localStorage.getItem("idioma") || "en";
 
 mudarIdioma(idioma);
 
