@@ -160,7 +160,7 @@
   "bancojava": "• Java Bank – A mock bank application created in VS Code using Java; it was built in a simple, straightforward manner to put into practice what I learned and the required concepts (Java banking and Object-Oriented Programming).",
   "jogomemoria": "• Memory Game – A memory game built using VS Code and JavaScript; icons were used instead of images.",
   "projetohistoria": "• History Project – This is a personal project of mine: a website where you can read about historical events and learn more about them. It is currently under development. In the future, I plan to add user profiles, a database, and more stories—with greater depth—all built using React."
-  "estantelivros": "• Bookshelf – Full-stack application to catalog read books and publish personal reviews, with search, filters, sorting, individual pages, and an admin panel. Built with React, Node.js, Express and PostgreSQL."
+  "curriculoNovo": "• Professional Resume – Responsive résumé redesign with a Matrix-inspired visual identity, customizable themes, PT/EN translation, a projects page, and PDF-ready printing."
 }
 
 

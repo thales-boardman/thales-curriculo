@@ -156,7 +156,7 @@
   "bancojava": "• Banco Java - Banco fictício criado usando VsCode com a linguagem Java, criado de forma simples e direta para implementar o que aprendi e os conceitos que foram pedidos (Banco Java e Orientação a Objetos);",
   "jogomemoria": "• Jogo da Memória - Jogo da memória feito usando VsCode e usando a linguagem JavaScript, não foram usado imagens e sim icones;",
   "projetohistoria": "• Projeto Historia - Esse projeto que eu fiz é algo pessoal meu, é um site que você pode ler sobre acontecimentos históricos e aprender mais sobre eles, ainda está em desenvolvimento. Futuramente quero adicionar perfil para as pessoas, banco de dados, mais histórias, juntamente com a profundidade nas mesmas, isso tudo usando React.",
-  "estantelivros": "• Estante de Livros - Aplicação full stack para catalogar livros lidos e publicar avaliações pessoais, com busca, filtros, ordenação, páginas individuais e painel administrativo. Desenvolvido com React, Node.js, Express e PostgreSQL."
+  "curriculoNovo": "• Currículo Profissional - Redesign responsivo do currículo com identidade visual inspirada em Matrix, temas personalizáveis, tradução PT/EN, página de projetos e impressão preparada para PDF."
 
 
 }

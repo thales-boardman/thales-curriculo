@@ -127,16 +127,3 @@ async function mudarIdioma(idioma){
 const idioma = localStorage.getItem("idioma") || "en";
 
 mudarIdioma(idioma);
-
-function getTranslation(obj, path) {
-  return path.split(".").reduce((acc, part) => acc && acc[part], obj);
-}
-
-document.querySelectorAll("[data-i18n]").forEach(el => {
-  const key = el.dataset.i18n;
-  const text = getTranslation(translations, key);
-
-  if (text) {
-    el.textContent = text;
-  }
-});
