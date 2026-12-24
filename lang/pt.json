@@ -155,7 +155,8 @@
   "sistemadespessas": "• Sistema de Aprovacao de Despesas - Este projeto foi desenvolvido em Java com o objetivo de demonstrar o funcionamento do padrão de projeto Chain of Responsibility. O sistema simula a aprovação de despesas em uma empresa. Cada responsável possui um limite de aprovação: o Gerente pode aprovar despesas até R$ 500, Diretor R$ 2mil e o Presidente até R$ 10mil. Acima disso é recusada;",
   "bancojava": "• Banco Java - Banco fictício criado usando VsCode com a linguagem Java, criado de forma simples e direta para implementar o que aprendi e os conceitos que foram pedidos (Banco Java e Orientação a Objetos);",
   "jogomemoria": "• Jogo da Memória - Jogo da memória feito usando VsCode e usando a linguagem JavaScript, não foram usado imagens e sim icones;",
-  "projetohistoria": "• Projeto Historia - Esse projeto que eu fiz é algo pessoal meu, é um site que você pode ler sobre acontecimentos históricos e aprender mais sobre eles, ainda está em desenvolvimento. Futuramente quero adicionar perfil para as pessoas, banco de dados, mais histórias, juntamente com a profundidade nas mesmas, isso tudo usando React."
+  "projetohistoria": "• Projeto Historia - Esse projeto que eu fiz é algo pessoal meu, é um site que você pode ler sobre acontecimentos históricos e aprender mais sobre eles, ainda está em desenvolvimento. Futuramente quero adicionar perfil para as pessoas, banco de dados, mais histórias, juntamente com a profundidade nas mesmas, isso tudo usando React.",
+  "estantelivros": "• Estante de Livros - Aplicação full stack para catalogar livros lidos e publicar avaliações pessoais, com busca, filtros, ordenação, páginas individuais e painel administrativo. Desenvolvido com React, Node.js, Express e PostgreSQL."
 
 
 }
